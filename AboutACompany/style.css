@@ -1,0 +1,188 @@
+/* Lance Bailey 9/23/25 AboutACompany style.css */
+
+/* color and box model to bar at top of screen */
+header {
+    background-color: #FCC61D;
+    padding: 5px;
+    padding-right: 15px;
+    text-align: right;
+    color: rgb(51, 56, 160);
+} 
+
+/* color and page margins to background */
+body {
+    background-image: radial-gradient(rgb(247, 247, 247), rgb(81, 61, 40));
+    background-color: rgb(56, 104, 148);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0px;
+    color: rgb(247, 247, 247);
+} 
+
+/* color alignment and box model to main text blocks */
+section {
+    background-color: rgb(51, 56, 160);
+    margin-left: 29%;
+    margin-right: 29%;
+    margin-top: 0%;
+    margin-bottom: 25px;
+    text-align: center;
+    padding-bottom: 40px;
+    padding-top: 40px;
+    font-size: 200%;
+} 
+
+/* font formating and box model to product titles */
+h2 {
+    font-size: 40px;
+    padding-left: 15px;
+    text-align: left;
+} 
+
+/* float aspect and box model to product images */
+.left {
+    float: left;
+    width: 130px;
+    padding: 20px 20px 0px 0px;
+}
+
+/* unique color alignment and box model to main text blocks*/
+.two {
+    background-color: rgb(51, 56, 160);
+    margin-left: 15%;
+    margin-right: 15%;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 0px;
+    font-size: 180%;
+}
+
+/* unique color alignment and box model to main text blocks */
+.three {
+    background-color: rgb(51, 56, 160);
+    margin-left: 29%;
+    margin-right: 29%;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    padding-left: 20px;
+    font-size: 200%;
+} 
+
+/* alignment to navigation bar */
+nav {
+    text-align: center;
+} 
+
+/* size to images/eatn.jpeg */
+.imgeatn {
+    width: 80%;
+} 
+
+/* font formting and box model to large phone number text on home */
+.phone {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style: italic;
+    font-size: 220%;
+    padding-top: 0px;
+} 
+
+/* fort formating to title on navigation bar */
+.title-1 {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style: italic;
+    font-size:30px;
+} 
+
+/* font formating to subtitles on navigation bar */
+.title-2 {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+}
+
+/* font formating to tagline on home */
+.tagline {
+    font-size: 80%;
+} 
+
+/* font formating and box model to product descriptions */
+.desc {
+    font-size: 70%;
+    text-align: left;
+    padding-right: 20px;
+} 
+
+/* color and box model to bar at bottom of screen */
+.footer-1 {
+     list-style-type: none;
+     margin: 0;
+     padding: 0;
+     overflow: hidden;
+     background-color: #FCC61D;
+     background-size:cover;
+} 
+
+/* color and box model to text in bar at bottom of screen */
+.footer-2 {
+     display: inline-block;
+     color: rgb(51, 56, 160);
+     text-align: center;
+     padding: 5px;
+     padding-left: 15px;
+     text-decoration: none;
+} 
+
+/* size and box model to main logo */
+.dirtman {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 0%;
+    width: 43%;
+} 
+
+/* font formating to fonts throughout HEADER AND FOOTER */
+.texturina-1 {
+  font-family: "Texturina", serif;
+  font-weight: 600;
+  font-style: normal;
+} 
+
+/* font formating to fonts throughout MAIN TEXT BLOCKS */
+.texturina-2 {
+  font-family: "Texturina", serif;
+  font-weight: 100;
+  font-style: normal;
+} 
+
+/* sticky scrolling formating and box model to navigation bar */
+.sticky-nav {
+  position: sticky; /* class follows the viewpoint of page when scrolling */
+  background: rgba(51, 56, 160, 0.739);
+  top: 30px;
+  padding: 15px;
+  margin-top: 20px;
+  margin-left: 4%;
+  margin-right: 4%;
+  z-index: 10; /* makes sticky formating the top-most aspect of the page */
+} 
+
+/* color to links */
+a {
+    color: rgb(247, 247, 247);
+} 
+
+/* color to links in FOOTER */
+a.foot {
+    color: rgb(51, 56, 160)
+} 
+
+/* highlight color to links */
+a:hover {
+     color: rgb(146, 117, 86);
+} 
